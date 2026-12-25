@@ -1,0 +1,221 @@
+
+\documentclass{article}
+
+\usepackage{graphicx}
+\usepackage{parskip}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{hyperref}
+
+\title{Proving $\mathrm{P}=\mathrm{NP}=\mathrm{PSPACE}$
+Through Relativization in Paraconsistent Logic}
+
+\author{Kaoru Aguilera Katayama}
+\date{December 24, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+In this document, we will prove the famous
+$\mathrm{P}$ vs.\ $\mathrm{NP}$ problem by proving
+$\mathrm{P}=\mathrm{NP}$ through relativization in
+paraconsistent logic and mathematics. Since something
+can be both true and false at the same time in
+paraconsistent logic, the relativization barrier does
+not apply. Therefore, using the $\mathrm{SAT}$ algorithm
+with a $\mathrm{TQBF}$ oracle, we prove
+$\mathrm{P}=\mathrm{NP}$. I also prove
+$\mathrm{P}=\mathrm{PSPACE}$.
+
+\end{abstract}
+
+\section{Proof of $\mathrm{P}=\mathrm{NP}$}
+
+Relativization is a barrier that prevents you from
+proving $\mathrm{P}=\mathrm{NP}$ through oracles
+\cite{baker1975}. Why? Because having an oracle for
+which $\mathrm{P}=\mathrm{NP}$ and another oracle for
+which $\mathrm{P}\neq\mathrm{NP}$ would cause a
+contradiction.
+
+However, this would not cause a contradiction in
+paraconsistent mathematics, where something can
+coexist as both true and false at the same time
+\cite{paraconsistent,dialetheism}. Therefore, we can
+paraconsistently prove $\mathrm{P}=\mathrm{NP}$
+through an oracle, using the classical oracle
+algorithm for $\mathrm{P}=\mathrm{NP}$.
+
+How do we deduce that
+$\mathrm{P}^{A}=\mathrm{NP}^{A}$ is equivalent to
+$\mathrm{P}=\mathrm{NP}$?
+
+Because in paraconsistent mathematics, something
+can be true and false at the same time, meaning
+that the behavior of machines with oracles would
+be exactly the same as in the world without oracles.
+
+This is something that does not hold in traditional
+mathematics because the statements
+
+\[
+\mathrm{P}^{B}\neq\mathrm{NP}^{B}
+\]
+
+and
+
+\[
+\mathrm{P}^{A}=\mathrm{NP}^{A}
+\]
+
+are both true at the same time. However,
+paraconsistent logic allows them to coexist.
+Therefore, the equivalence
+
+\[
+\mathrm{P}^{A}=\mathrm{NP}^{A}
+\iff
+\mathrm{P}=\mathrm{NP}
+\]
+
+is correct.
+
+And if you are wondering why I do not mention
+the equivalence involving
+$\mathrm{P}^{B}\neq\mathrm{NP}^{B}$, it is because
+both can coexist at the same time.
+
+Consider this: if something can be both true and
+false, it means that one states that the algorithm
+does not exist, while the other presents the
+algorithm, and both are valid simultaneously,
+something like a metaphorical superposition of
+states.
+
+Therefore, you choose the one that provides the
+algorithm, which will work because it is both
+true and false at the same time.
+
+The proof is the proof of the relativization
+barrier \cite{baker1975}, but written in
+paraconsistent logic. We proceed until we
+demonstrate that
+
+\[
+\mathrm{P}^{A}=\mathrm{NP}^{A}
+\]
+
+and
+
+\[
+\mathrm{P}^{B}\neq\mathrm{NP}^{B}.
+\]
+
+From there, we define everything we have
+previously stated, including that both can
+coexist simultaneously.
+
+Since both have been proven and both are true,
+we choose
+
+\[
+\mathrm{P}^{A}=\mathrm{NP}^{A},
+\]
+
+which is equivalent to $\mathrm{P}=\mathrm{NP}$
+because there is no contradiction even though
+$\mathrm{P}^{A}=\mathrm{NP}^{A}$ and
+$\mathrm{P}^{B}\neq\mathrm{NP}^{B}$ are both
+true at the same time.
+
+Therefore, since
+
+\[
+\mathrm{P}^{A}=\mathrm{NP}^{A},
+\]
+
+we conclude that
+
+\[
+\boxed{\mathrm{P}=\mathrm{NP}}.
+\]
+
+\hfill $\square$
+
+The algorithm is $\mathrm{SAT}$ with a
+$\mathrm{TQBF}$ oracle.
+
+\[
+A=\mathrm{TQBF}
+\]
+
+\[
+B=\text{The oracle under which the complexity
+classes remain separated.}
+\]
+
+Since $\mathrm{TQBF}$ is $\mathrm{PSPACE}$-complete
+\cite{complexity}, and the $\mathrm{TQBF}$ oracle
+can solve it in polynomial time, therefore
+
+\[
+\mathrm{P}^{A}=\mathrm{PSPACE}^{A}.
+\]
+
+Now, as we stated, in paraconsistent logic,
+\textbf{the behavior of machines with oracles
+would be exactly the same as in the world
+without oracles}, as we explained when proving
+$\mathrm{P}=\mathrm{NP}$, because there would be
+no relativization barrier.
+
+Therefore, since
+
+\[
+\mathrm{P}^{A}=\mathrm{PSPACE}^{A},
+\]
+
+we conclude that
+
+\[
+\boxed{\mathrm{P}=\mathrm{PSPACE}}.
+\]
+
+$\mathrm{P}=\mathrm{PSPACE}$ has thus been proven.
+
+\hfill $\square$
+
+\begin{thebibliography}{9}
+
+\bibitem{baker1975}
+Theodore Baker, John Gill, and Robert Solovay.
+\textit{Relativizations of the
+$\mathcal{P}=\mathcal{NP}$ Question}.
+SIAM Journal on Computing,
+Vol.~4, No.~4, pp.~431--442, 1975.
+\href{https://doi.org/10.1137/0204037}
+{doi:10.1137/0204037}.
+
+\bibitem{paraconsistent}
+Stanford Encyclopedia of Philosophy.
+\textit{Paraconsistent Logic}.
+\url{https://plato.stanford.edu/entries/logic-paraconsistent/}
+
+\bibitem{dialetheism}
+Stanford Encyclopedia of Philosophy.
+\textit{Dialetheism}.
+\url{https://plato.stanford.edu/entries/dialetheism/}
+
+\bibitem{complexity}
+Stanford Encyclopedia of Philosophy.
+\textit{Computational Complexity Theory}.
+Theorem 3.5: $\mathrm{TQBF}$ is
+$\mathrm{PSPACE}$-complete.
+\url{https://plato.stanford.edu/entries/computational-complexity/}
+
+\end{thebibliography}
+
+\end{document}
