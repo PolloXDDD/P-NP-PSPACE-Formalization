@@ -1,0 +1,6 @@
+name = "PNPPSPACE"
+version = "0.1.0"
+defaultTargets = ["PNPPSPACE"]
+
+[[lean_lib]]
+name = "PNPPSPACE"
