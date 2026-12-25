@@ -34,4 +34,3 @@ The project pins Lean 4.19.0 and currently uses only its core library. GitHub Ac
 - `docs/`: roadmap and open obligations
 - `.github/`: CI and contribution templates
 
-A passing build verifies the declarations included in the project, not the validity of the entire article. No new license is assumed; contact the repository owner about licensing if needed.
