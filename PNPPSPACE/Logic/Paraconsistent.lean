@@ -25,6 +25,7 @@ theorem contradiction_designated : designated both ∧ designated (neg both) := 
 theorem non_explosion :
     ∃ p q : TruthValue, designated p ∧ designated (neg p) ∧ ¬ designated q := by
   refine ⟨both, neither, rfl, rfl, ?_⟩
+  change ¬ (false = true)
   decide
 
 end PNPPSPACE.Logic
