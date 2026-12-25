@@ -8,8 +8,14 @@ An open collaborative project to formalize and investigate the proposed argument
 
 ## Original paper
 
+### English
+
 - [PDF](paper/Proving_P%3DNP%3DPSPACE_Through_Relativization_in_Paraconsistent_Logic.pdf)
 - [LaTeX source](paper/main.tex)
+### Español
+
+- [Artículo original en LaTeX](paper/es/main.tex)
+
 - [Original announcement on X](https://x.com/AguileraKa63305/status/2136179647616279025)
 
 ## Start contributing

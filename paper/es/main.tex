@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{parskip}
+\title{Probando P=NP=PSPACE mediante relativizacion en logica paraconsistente}
+\author{Kaoru Aguilera Katayama}
+\date{December 24, 2026}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+    En este documento probaremos el problema famosisimo de P vs NP, probando P=NP mediante relativización en logica y matematica paraconsistente. Debido a que en logica paraconsistente puede ser algo cierto y falso a la vez. Por lo tanto no aplica la barrera de la relativización. Y con el algoritmo de SAT con oraculo TQBF. Probamos P=NP. Y tambien pruebo P=PSPACE. 
+\end{abstract}
+\section{Prueba de P=NP}
+La relativizacion es una barrera que haga que no puedas probar P=NP mediante oraculos, por que? por que al haber un oraculo P=NP y un oraculo P no es igual a NP causaria una contradicción. Pero no causaria una constradicción si estamos en las matematicas paraconsistentes aqui puede coexistir que algo sea cierto y falso a la vez. Por lo tanto podemos probar paraconsistentemente que P=NP mediante un oraculo. Con el algoritmo clasico de oraculo P=NP.
+
+Como deducimos que Pa = NPa es igual a P=NP, por que en las matematicas paraconsistentes, puede ser cierto algo y al mismo tiempo falso, entonces se cumple que el comportamiento de las máquinas con oráculos sería exactamente igual al del mundo sin oráculos. que es algo que es algo que no se cumple en las matematicas tradicionales, por que la afirmacion Pb no es igual a NPb, y Pa es igual a NPa son ciertas las 2 al mismo tiempo. Pero en la logica paraconsistente, si los permite. Por lo tanto Pa= NPa equivale a P=NP es correcta. Y si se preguntan por que no menciono a la equivalencia Pb no es igual a NPb , Es por que pueden coexistir a la vez. y miren si dicen que puede ser cierto y falso, significa que uno dice que no existe el algoritmo, pero el otro presenta el algoritmo, y son validos a la vez , algo como una superposicion metaforica de estados.  entones escojes el que si te da el algoritmo. que si funcionara, por que es cierto y falso a la vez. 
+
+Y la prueba, es la prueba de la barrera de la relativizacion pero escrita en logica paraconsistente y llegamos hasta donde demostramos que Pa = NPa Y Pb no es igual a NPb. y de ahi definimos todo lo que dijimos, y que pueden coexistir a la vez, y ya que estan probados y los 2 son verdades. elejimos el de Pa =NPa , y que equivale a P=NP por que no hay contradiccion aun que las Pa=NPa y Pb no es igual a NPb sean ciertos a la ves, entonces por que Pa=NPa por lo tanto P=NP. QED.
+
+El algoritmo es SAT con oráculo TQBF.
+
+a=TQBF
+b= el oraculo donde las complejidades quedan separadas
+
+Por que TQBF es PSPACE COMPLETO. Y el oraculo TQBF puede resolverlo en tiempo P, por lo tanto Pa=PSPACEa .  
+
+Ahora como dijimos, el la logica para consistente \textbf{el comportamiento de las máquinas con oráculos sería exactamente igual al del mundo sin oráculos} . Como explicamos al probar P=NP. Por que no habria la barrera de relativización. Por lo tanto por que Pa=PSPACEa  por lo tanto P=PSPACE ,  P=PSPACE queda probado.
+\end{document}
